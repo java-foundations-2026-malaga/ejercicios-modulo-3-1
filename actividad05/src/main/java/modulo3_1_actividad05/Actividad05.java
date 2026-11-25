@@ -5,10 +5,10 @@ public class Actividad05 {
         int dato = 25;
         System.out.println("Edad: " + dato);
 
-        dato = "Madrid";
-        System.out.println("Ciudad: " + dato);
+        String sdato = "Madrid";
+        System.out.println("Ciudad: " + sdato);
 
-        dato = 1.75;
-        System.out.println("Altura: " + dato);
+        double hdato = 1.75;
+        System.out.println("Altura: " + hdato);
     }
 }

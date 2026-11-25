@@ -8,5 +8,10 @@ public class Actividad14 {
         double impuesto = 0.21;
 
         // TODO: calcula subtotal, impuesto aplicado y total.
+
+        System.out.println("Producto: " + producto);
+        System.out.println("Subtotal: " + precioUnitario * cantidad);
+        System.out.println("Impuesto: " + (precioUnitario * cantidad) * impuesto);
+        System.out.println("Total: " + ((precioUnitario * cantidad) + ((precioUnitario * cantidad) * impuesto)));
     }
 }
